@@ -3,6 +3,9 @@
 **Functions**
 
 underscoreThrottle
+
 readFileIntoDataUrl
+
 cleanHtml
+
 wysiwyg
