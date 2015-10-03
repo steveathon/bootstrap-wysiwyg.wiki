@@ -1,8 +1,8 @@
-# bootstrap-wysiwyg Goals and Roadmap
+## bootstrap-wysiwyg Goals and Roadmap
 
-## Goals
+### Goals
 
-## Roadmap
+### Roadmap
 
 Feature  | Estimated Milestone for Completion
 ------------- | -------------
