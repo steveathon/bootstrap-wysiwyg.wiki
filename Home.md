@@ -1,4 +1,4 @@
 Welcome to the bootstrap-wysiwyg wiki!
 
-[[API for Contributors]]
-[[Currently in Dev]]
+* [[API for Contributors]]
+* [[Currently in Dev]]
